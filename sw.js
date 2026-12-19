@@ -1,5 +1,5 @@
 /* Vessel & Crew Inspection — iPhone PWA offline service worker */
-const CACHE = 'vessel-crew-inspection-pwa-fixed47-cert-pdf-five-columns-icons-20261219-v3';
+const CACHE = 'vessel-crew-inspection-pwa-fixed47-cert-pdf-five-columns-icons-20261219-v4';
 const APP_SHELL = [
   './',
   './index.html',
@@ -8,6 +8,7 @@ const APP_SHELL = [
   './icons/icon-180.png',
   './icons/apple-touch-icon-v2.png',
   './icons/icon-192.png',
+  './icons/icon-192.png?v=20261219-favicon',
   './icons/icon-512.png'
 ];
 
